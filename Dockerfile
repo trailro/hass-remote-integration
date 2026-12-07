@@ -6,7 +6,7 @@ FROM python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd3190
 # can update or roll back HA with a restart, and image rebuilds are cheap.
 # What a fresh volume installs when it is not told to take the newest, and the fallback when PyPI cannot
 # be reached.  A recent, well-tested release - NOT the oldest one that works: that is HA_VERSION_MIN.
-ARG HA_VERSION=2026.11.1
+ARG HA_VERSION=2026.12.1
 # The oldest release this image installs at all; anything older is refused before a change is scheduled,
 # and no force lifts it.  2026.5.0 is the oldest measured to work (see README, "Python versions"): older
 # releases pin requirements that have no wheel for this image's Python anyway.
